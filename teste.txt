@@ -1,2 +1,19 @@
 commit 2
 
+commit 3
+
+commit 4
+
+nova modificacao, comando para voltar um commit
+git reset --soft HEAD¨1  (o head 1 é para voltar 1 commit para tras)
+
+desfas as alteracoes e nao tem como recuperar
+git reset --hard HEAD~1
+
+cria branch
+git branch <nome>
+
+
+entra na branch
+git checkout <nomebranch>
+
